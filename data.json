@@ -289,6 +289,41 @@
     {"name": "Fitness / Body Operating Report", "purpose": "Rocky IV Protocol adherence + metrics", "freq": "Weekly (planned)", "when": "—", "github": "not started", "drive": "not started", "lastGen": "—", "lastReviewed": "—", "signals": "—", "actions": "—", "changedThesis": "—"}
   ],
 
+  "creditSpreads": {
+    "label": "ATLAS Thesis 08 — AI Bubble Credit Spread Tracker",
+    "asOf": "2026-07-25",
+    "read": "Credit markets are pricing AI infrastructure risk before equities have caught up. Barclays now treats Oracle CDS as a liquid hedge on AI capex, OpenAI execution, and data-center spending narratives.",
+    "manualCds": [
+      {"name": "Oracle 5-year CDS", "level": "~203 bps", "note": "Record high — above 2008 crisis peak", "source": "https://finance.yahoo.com/technology/ai/articles/big-techs-182-billion-ai-100123901.html"},
+      {"name": "Oracle credit rating", "level": "BBB", "note": "Downgraded by S&P, one notch above junk", "source": "https://en.sedaily.com/finance/2026/07/22/doubts-over-ai-profitability-spread-as-oracle-credit-risk"},
+      {"name": "Hyperscaler basket CDS (incl. Oracle)", "level": "~75 bps", "note": "Near 7-year high", "source": "https://finance.yahoo.com/technology/ai/articles/big-techs-182-billion-ai-100123901.html"},
+      {"name": "Hyperscaler basket CDS (ex-Oracle)", "level": "~49 bps", "note": "Highest since at least 2018", "source": "https://finance.yahoo.com/technology/ai/articles/big-techs-182-billion-ai-100123901.html"}
+    ],
+    "capex": [
+      {"name": "Combined 2026 AI capex guidance", "level": "~$725B", "note": "+77% YoY (Amazon, Microsoft, Alphabet, Meta)", "source": "https://valueaddvc.com/blog/big-tech-ai-capex-in-2025-microsoft-google-meta-amazon-and-the-spending-race"},
+      {"name": "AI capex-to-revenue gap (Sequoia, David Cahn)", "level": "~$600B/yr", "note": "Unaccounted-for annual gap between AI infra spend and AI ecosystem revenue", "source": "https://www.forbes.com/sites/jasonkirsch/2026/06/02/the-ai-capex-to-revenue-gap-is-widening---and-markets-are-starting-to-notice/"}
+    ],
+    "freeProxies": [
+      {"name": "ICE BofA US High Yield OAS", "series": "FRED: BAMLH0A0HYM2", "cadence": "Daily, free, no key required"},
+      {"name": "ICE BofA US Corporate IG OAS", "series": "FRED: BAMLC0A0CM", "cadence": "Daily, free, no key required"},
+      {"name": "HYG/LQD ratio", "series": "Any broker/chart platform", "cadence": "Quick high-yield vs investment-grade stress proxy"}
+    ],
+    "positioning": [
+      {"type": "Long", "idea": "AI monetization names already converting to positive FCF, screened away from the highest-CDS-widening balance sheets."},
+      {"type": "Short / pair", "idea": "Long the healthiest hyperscaler credit (ex-Oracle basket) vs. short the most levered AI-infrastructure credit — isolates execution risk without a directional AI bet."},
+      {"type": "Hedge", "idea": "Cheap, defined-risk convexity — OTM puts on concentrated AI-capex indices (e.g. QQQ) or CDX IG protection proxies, sized as portfolio insurance."}
+    ],
+    "checklist": [
+      "Log latest Oracle CDS + hyperscaler basket levels from financial press",
+      "Pull BAMLH0A0HYM2 / BAMLC0A0CM from FRED, note week-over-week change",
+      "Note any rating-agency action on hyperscaler debt",
+      "Flag hyperscaler earnings/guidance updates affecting capex trajectory",
+      "Cross-reference against Fed policy path",
+      "Update long/short/hedge ideas if the spread trend reverses or accelerates"
+    ],
+    "codeRef": "atlas-jarvis/credit/ (credit_engine.py, config.py) + actions/credit_report.py — voice tool 'credit_report'"
+  },
+
   "projects": {
     "fsm": {"label": "Flow State Macro", "icon": "FSM", "fields": {
       "Mission": "Macro education made public — the voice of stewardship.",
