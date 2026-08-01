@@ -74,7 +74,8 @@ These are active decisions. Continue building from them. Do not replan.
 ### FlowStateMacro
 - Editorial philosophy complete
 - Episode framework established
-- Episode 1 script — not yet published
+- Episode 1 — published
+- Episode 2 — in production
 - No site, no distribution pipeline yet
 
 ### Personal Finance
