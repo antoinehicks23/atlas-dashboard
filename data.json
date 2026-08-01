@@ -37,7 +37,9 @@
       {"n": "07", "title": "Impact", "desc": "Family, service, community, generational roots. The reason the whole chain exists."}
     ],
     "finalInstruction": "If Atlas must choose between becoming more sophisticated or helping Antoine become a better steward, always choose the latter. Every feature should simplify decisions, reinforce stewardship, preserve optionality, and free attention for relationships, family, service, deep work, and long-term impact.",
-    "designConsequence": "This dashboard obeys the final instruction: no module exists here unless it simplifies a real recurring decision or preserves a lesson. Anything that becomes decoration gets deleted."
+    "designConsequence": "This dashboard obeys the final instruction: no module exists here unless it simplifies a real recurring decision or preserves a lesson. Anything that becomes decoration gets deleted.",
+    "operatorPrinciple": "Optimize for the man before the machine. If a project is being used to prove worth instead of to develop capability, name it. The bottleneck has never been Python, bookkeeping, or capital — it is the old pattern that performance earns being seen. Separating worth from output is part of the curriculum, not a distraction from it. Work driven by stewardship and work driven by fear of not being enough are not the same work, even when they look identical from the outside.",
+    "identity": "Steward. Not trader, not entrepreneur, not programmer, not bookkeeper — every project is apprenticeship toward that one identity."
   },
 
   "priorities": [
@@ -116,7 +118,16 @@
     {"rule": "No trading outside the four locked instruments without prior review", "why": "XAUUSD, CL, COPPER, USDJPY. Consultation before expansion"},
     {"rule": "Never mix personal and business expenses", "why": "Clean books from Day One — auditability is identity, not chore"},
     {"rule": "Never skip the Weekly Executive Review two weeks in a row", "why": "The review is the immune system of the whole operation"},
-    {"rule": "Sophistication is never the goal", "why": "Stewardship is. Complexity must always justify itself against the final instruction"}
+    {"rule": "Sophistication is never the goal", "why": "Stewardship is. Complexity must always justify itself against the final instruction"},
+    {"rule": "No achievement chased to be seen — only capability chased to compound", "why": "Performance-for-worth was the childhood pattern. Stewardship, not proving myself, is the operating principle now"}
+  ],
+
+  "decisionFilter": [
+    {"option": "Ignore", "question": "Does this compound anything, for anyone, ever?", "use": "No connection to Atlas, FHC, FSM, trading, or bookkeeping — and no path to becoming one"},
+    {"option": "Delegate", "question": "Does someone else's judgment produce the same outcome at lower cost to my attention?", "use": "The task is real but doesn't require building my own judgment — AI, a contractor, or a tool already does it"},
+    {"option": "Study", "question": "Would understanding this deepen judgment before there's capital or time to risk on it?", "use": "Genuine unknown that sits upstream of a real decision — reading, a course, a mentor conversation"},
+    {"option": "Build", "question": "Does this teach a skill in the stack, or become a module Atlas will actually use?", "use": "Fits the current Atlas phase and the current skill-stack rung — not a later phase pulled forward"},
+    {"option": "Buy", "question": "Is the outcome worth more than the capital and optionality spent to acquire it, right now?", "use": "Only after the relevant gate is satisfied and the rules for it are already documented"}
   ],
 
   "decisionJournalSeeds": [
@@ -427,6 +438,7 @@
   },
 
   "documents": [
+    {"name": "Operating Charter — Master Prompt (Aug 2026)", "status": "canonical", "location": "GitHub", "updated": "2026-08-01", "next": "Reference before every planning session; revise only with compelling reason"},
     {"name": "FHC Constitution (immutable)", "status": "draft", "location": "both", "updated": "2026-06-08", "next": "Finalize and commit — after ratification it does not change"},
     {"name": "FHC Investment Philosophy", "status": "active", "location": "both", "updated": "2026-06-20", "next": "Add margin-of-safety case studies"},
     {"name": "FHC Investment Policy Statement", "status": "not started", "location": "—", "updated": "—", "next": "Draft outline in Gate III"},
